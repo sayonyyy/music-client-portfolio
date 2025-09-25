@@ -204,7 +204,7 @@ img {
 }
 
 .hero p {
-  font-size: 1.35rem;
+  font-size: 0.5rem;
   font-weight: 500;
   opacity: .9;
   margin: 1rem 0 2.2rem;
@@ -290,7 +290,7 @@ img {
 
 .page p {
   max-width: 800px;
-  font-size: 1.15rem;
+  font-size: 1rem;
   line-height: 1.7;
   text-align: center;
   margin-top: 1rem;
@@ -395,6 +395,93 @@ form label {
   opacity: 2;
 }
 
+/* Container for contact section */
+#contact .contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+/* Form styling */
+#contact form {
+  flex: 1 1 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Contact section flex container */
+#contact .contact-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap; /* keeps it responsive */
+}
+
+/* Form styling */
+#contact form {
+  flex: 1 1 400px; /* takes left space */
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Contact info styling (right side) */
+#contact .contact-info {
+  background: #1a1a1a; /* dark background */
+  padding: 20px;
+  border-radius: 15px;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+#contact .contact-info p {
+  margin: 10px 0;
+}
+
+.contact-info .contact-row{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  gap: 4rem;
+  margin: 8px 0;
+}
+
+#contact .contact-info a {
+  position: relative;
+  text-decoration: none;
+  font-weight: 600;
+  color: #00e6e6;
+  transition: color 0.3s ease;
+}
+
+#contact .contact-info a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 2px;
+  background: #00ffe1;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.5s ease;
+}
+
+#contact .contact-info a:hover,
+#contact .contact-info a.active {
+  color: #00ffe1;
+}
+
+#contact .contact-info a:hover::after,
+#contact .contact-info a.active::after {
+  transform-origin: left;
+  transform: scaleX(1);
+}
+
+
 .social-links {
   margin-top: 3rem;
   text-align: center;
@@ -408,7 +495,7 @@ form label {
 }
 
 .social-icons a {
-  font-size: 2rem;
+  font-size: 2.5rem;
   color: #bceff9;
   transition: transform 0.3s ease;
 }
@@ -466,8 +553,20 @@ footer {
 
   .glow-text {
     -webkit-text-stroke: 1.5px #c3baba; 
-  text-shadow: 0 8px 30px #0000009d;
+    text-shadow: 0 8px 30px #0000009d;
   }
+
+  #about .glow-text{
+    margin-top: 1rem;
+  }
+
+  #about .hero-about p{
+    font-size: 0.82rem;
+  }
+
+ #music{
+  padding-bottom: 6rem
+ }
 
   .nav-links {
     gap: 1rem;
@@ -555,4 +654,29 @@ footer {
     gap: 1rem;
     justify-content: center;
   }
+
+  .social-icons a {
+    font-size: 2rem;
+  }
+
+  .contact-info .contact-row {
+    display: flex;
+    flex-direction: column; 
+    gap: 0rem;           /* space between email & WhatsApp */
+    align-items: flex-start; /* optional: left-align text */
+    text-align: left;
+  }
+
+  #contact .contact-info{
+    padding: 0 70px 0 70px;
+  }
+
+  .contact-info .contact-row .line {
+    display: none; /* remove separator */
+  }
+
+  .contact-info .contact-row p {
+    font-size: 0.85rem; /* slightly bigger for readability */
+  }
+
 }
