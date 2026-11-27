@@ -168,7 +168,7 @@ document.addEventListener("DOMContentLoaded", () => {
         el.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}?autoplay=1&rel=0`;
         el.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
         el.allowFullscreen = true;
-        el.title = card.querySelector("h3").textContent;
+        el.title = card.querySelector("h3")?.textContent || "Live show video";
       } else {
         el = document.createElement("video");
         el.src = mp4;
@@ -179,7 +179,7 @@ document.addEventListener("DOMContentLoaded", () => {
       }
       card.appendChild(el);
       card.querySelector(".video-play").remove();
-      card.querySelector(".video-meta").remove();
+      card.querySelector(".video-meta")?.remove();
       card.classList.add("loaded");
     });
   });
