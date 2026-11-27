@@ -1098,6 +1098,7 @@ form .btn {
 @media (max-width: 767px) {
   .nav-toggle {
     display: block;
+    margin-left: auto;
   }
   .nav {
     background: #0b0912e6;
