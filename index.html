@@ -1,200 +1,511 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light">
-  <title>ARBAAZ | Singer Portfolio</title>
-  <link rel="stylesheet" href="style.css?v=2">
-<script src="script.js?v=2"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-</head>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0912" />
+    <title>Arbaaz Hossain | Singer</title>
+    <meta
+      name="description"
+      content="Arbaaz Hossain – Bollywood singer from India. Listen to latest tracks, see live performances and get in touch for bookings."
+    />
+    <meta property="og:title" content="Arbaaz Hossain | Singer" />
+    <meta
+      property="og:description"
+      content="Where melodies meet soul. Listen to tracks, watch live moments, get in touch."
+    />
+    <meta property="og:image" content="assets/images/port-main.jpg" />
 
-<body>
-  <nav>
-    <h1 class="logo">🎙 Arbaaz</h1>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#music">Tracks</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css?v=3" />
+    <script src="script.js?v=3" defer></script>
+  </head>
 
-<section id="home" class="page">
-  <div class="home-container">
-    <div class="hero">
-      <h2>Hey there! I'm <span>ARBAAZ HOSSAIN</span></h2>
-      <p>Where melodies meet soul <i class="fa-solid fa-music"></i></p>
-      <a href="#music" class="glow-btn">Listen Now</a>
-    </div>
-    <div class="image">
-      <img src="assets/images/port-main.jpg" alt="Arbaaz Hossain"/>
-    </div>
-  </div>
-</section>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
 
-  <section id="about" class="page">
-    <div class="about-container">
-      <div class="image" id="about-img">
-        <img src="assets/images/about-img.jpg" alt="Arbaaz Hossain" />
-      </div>
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+      <a href="#home" class="logo"
+        ><i class="fa-solid fa-microphone-lines"></i> Arbaaz</a
+      >
 
-     <div class="hero-about">
-        <h2 class="glow-text">Meet the Artist</h2>
-        <p>
-          Music is not just what I sing - it’s the language of my heart. <br>
-          I’m <strong>Arbaaz Hossain</strong>, a singer from India.  
-          Bollywood singing is my passion, but it’s more than fame or lights — it’s about sharing what I feel,  
-          the emotions that words alone can’t capture.  
-        </p>
-        <p>
-          I started singing at small gatherings, recording songs on my phone, dreaming of one day performing  
-          for people who connect with the story behind the music. Every concert, every recording, every practice  
-          is about finding that connection — when someone listens and feels the song inside themselves too.  
-        </p>
-        <p>
-          My journey hasn’t been easy. There have been struggles, doubts, and nights of silence,  
-          but music kept me going. Today, when I sing, it’s not just my voice you hear —  
-          it’s the story of all those moments, shared with anyone willing to listen.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section id="music" class="page">
-    <h2 class="glow-text">Latest Tracks</h2>
-    <div class="music-player">
-      <div class="track">
-        <h4><i class="fas fa-music"></i> Pyar ki Baatein</h4>
-        <audio controls>
-          <source src="assets/music/kya_tumhe_pyar_hai.m4a" type="audio/mp4">
-        </audio>
-      </div>
-      <div class="track">
-        <h4><i class="fas fa-music"></i> Dil Ibaadat</h4>
-        <audio controls>
-          <source src="assets/music/dil_ibaadat.m4a" type="audio/mp4">
-        </audio>
-      </div>
-    </div>
-  </section>
-
-  <section id="gallery" class="page">
-    <h2 class="glow-text">On Stage</h2>
-    <div class="gallery">
-      <img src="assets/images/stage1.jpg" alt="Live concert 1">
-      <img src="assets/images/stage2.jpg" alt="Live concert 2">
-      <img src="assets/images/stage3.jpg" alt="Live concert 3">
-    </div>
-  </section>
-
-
-  <section id="contact" class="page">
-    <h2 class="glow-text">Get in Touch</h2>
-
-    <div class="contact-section">
-    <form id="contactForm" action="https://formspree.io/f/manogyrw" method="POST">
-      <input type="text"  name="name"  placeholder="Your Name"   required />
-      <input type="email" name="email" placeholder="Your Email"  required />
-      <textarea name="message" rows="5" placeholder="Drop a message…" required></textarea>
-
-      <button type="submit" class="glow-btn2">
-        Send <i class="fas fa-paper-plane"></i>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span><span></span><span></span>
       </button>
-    </form>
 
-    <!-- Contact Details -->
-    <div class="contact-info">
-      <div class="contact-row">
-        <p><strong>Email: </strong> <a href="mailto:arbaazh66@gmail.com"> arbaazh66@gmail.com</a></p>
-        <p class="line">|</p>
-        <p><strong>WhatsApp: </strong> <a href="https://wa.me/919875376808" target="_blank"> +91 9875376808</a></p>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#music">Tracks</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section id="home" class="hero">
+        <div class="glow glow-a"></div>
+        <div class="glow glow-b"></div>
+
+        <div class="wrap hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">
+              Singer &nbsp;·&nbsp; Bollywood &nbsp;·&nbsp; Sufi &nbsp;·&nbsp;
+              India
+            </p>
+            <h1>Hey there, I'm <span class="grad">Arbaaz Hossain</span></h1>
+            <p class="lead">
+              Making Bollywood Meet Sufi <i class="fa-solid fa-music"></i>
+            </p>
+
+            <div class="btn-row">
+              <a href="#music" class="btn btn-primary"
+                ><i class="fa-solid fa-play"></i> Listen Now</a
+              >
+              <a href="#contact" class="btn btn-ghost">Book / Say hi</a>
+            </div>
+
+            <ul class="hero-tags">
+              <li>Live shows</li>
+              <li>Studio recordings</li>
+              <li>Bollywood</li>
+            </ul>
+          </div>
+
+          <div class="hero-photo reveal">
+            <div class="photo-frame">
+              <img
+                src="assets/images/port-main.jpg"
+                alt="Arbaaz Hossain on a rooftop at dusk"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="eq" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-hint" aria-label="Scroll to About"
+          ><i class="fa-solid fa-chevron-down"></i
+        ></a>
+      </section>
+
+      <!-- ============ MARQUEE ============ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Live the music</span><span>Bolly-Sufi</span><span>Sufi</span
+          ><span>Bollywood</span><span>Live the music</span
+          ><span>Bolly-Sufi</span><span>Sufi</span><span>Bollywood</span>
+          <span>Live the music</span><span>Bolly-Sufi</span><span>Sufi</span
+          ><span>Bollywood</span><span>Live the music</span
+          ><span>Bolly-Sufi</span><span>Sufi</span><span>Bollywood</span>
+        </div>
       </div>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section">
+        <div class="wrap about-grid">
+          <div class="about-photo reveal">
+            <img
+              src="assets/images/about-img.jpg"
+              alt="Arbaaz Hossain in a white shirt and sunglasses"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="about-copy reveal">
+            <p class="eyebrow">About</p>
+            <h2 class="title">Meet the Artist</h2>
+            <blockquote>
+              Music is not just what I sing – it's the language of my heart.
+            </blockquote>
+
+            <p>
+              I'm <strong>Arbaaz Hossain</strong>, a singer from India.
+              Bollywood singing is my passion, but it's more than fame or lights
+              – it's about sharing what I feel, the emotions that words alone
+              can't capture.
+            </p>
+            <p>
+              I started singing at small gatherings, recording songs on my
+              phone, dreaming of one day performing for people who connect with
+              the story behind the music. Every concert, every recording, every
+              practice is about finding that connection – when someone listens
+              and feels the song inside themselves too.
+            </p>
+            <p>
+              My journey hasn't been easy. There have been struggles, doubts,
+              and nights of silence, but music kept me going. Today, when I
+              sing, it's not just my voice you hear – it's the story of all
+              those moments, shared with anyone willing to listen.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TRACKS ============ -->
+      <section id="music" class="section section-alt">
+        <div class="wrap narrow">
+          <div class="section-head reveal">
+            <p class="eyebrow">Music</p>
+            <h2 class="title">Latest Tracks</h2>
+            <p class="sub">Press play and let the song do the talking.</p>
+          </div>
+
+          <div class="tracks">
+            <article
+              class="track reveal"
+              data-src="assets/music/kya_tumhe_pyar_hai.m4a"
+            >
+              <button class="play" aria-label="Play Pyar ki Baatein">
+                <i class="fa-solid fa-play"></i>
+              </button>
+              <div class="track-body">
+                <div class="track-top">
+                  <h3>Pyar ki Baatein</h3>
+                  <span class="time"
+                    ><span class="cur">0:00</span> /
+                    <span class="dur">--:--</span></span
+                  >
+                </div>
+                <div
+                  class="bar"
+                  role="slider"
+                  aria-label="Seek"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                  tabindex="0"
+                >
+                  <div class="bar-fill"></div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="track reveal"
+              data-src="assets/music/dil_ibaadat.m4a"
+            >
+              <button class="play" aria-label="Play Dil Ibaadat">
+                <i class="fa-solid fa-play"></i>
+              </button>
+              <div class="track-body">
+                <div class="track-top">
+                  <h3>Dil Ibaadat</h3>
+                  <span class="time"
+                    ><span class="cur">0:00</span> /
+                    <span class="dur">--:--</span></span
+                  >
+                </div>
+                <div
+                  class="bar"
+                  role="slider"
+                  aria-label="Seek"
+                  aria-valuemin="0"
+                  aria-valuemax="100"
+                  aria-valuenow="0"
+                  tabindex="0"
+                >
+                  <div class="bar-fill"></div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>      
+      
+      <!-- ============ VIDEOS ============ -->
+      <!--
+      HOW TO ADD A LIVE SHOW VIDEO
+      YouTube: put the video ID in data-yt  (youtube.com/watch?v=ABC123xyz  ->  data-yt="ABC123xyz")
+      Own file: put the path in data-mp4    (e.g. data-mp4="assets/videos/show1.mp4") and a thumbnail in data-poster
+      Copy a whole <article class="video-card"> block to add more.
+    -->
+      <section id="videos" class="section section-alt">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Live</p>
+            <h2 class="title">Live Shows</h2>
+            <p class="sub">
+              Catch Arbaaz on stage. More on
+              <a
+                class="inline-link"
+                href="https://www.youtube.com/@arbuvlogs66"
+                target="_blank"
+                rel="noopener"
+                >YouTube</a
+              >.
+            </p>
+          </div>
+
+          <div class="videos">
+            <article class="video-card reveal" data-yt="" data-mp4="assets/images/liveshow1.mp4" data-poster="assets/images/video1.jpeg">
+              <button class="video-play" aria-label="Play liveshow1"><i class="fa-solid fa-play"></i></button>
+            </article>
+
+            <article class="video-card reveal" data-yt="" data-mp4="assets/images/liveshow2.mp4" data-poster="assets/images/video2.jpeg">
+              <button class="video-play" aria-label="Play liveshow2"><i class="fa-solid fa-play"></i></button>
+            </article>
+
+            <article class="video-card reveal" data-yt="" data-mp4="assets/images/liveshow3.mp4" data-poster="assets/images/video3.jpeg">
+              <button class="video-play" aria-label="Play liveshow3"><i class="fa-solid fa-play"></i></button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ AWARDS ============ -->
+      <!--
+      HOW TO ADD AN AWARD
+      Save the award photo as assets/images/award1.jpg (award2.jpg ...). If the file is missing, a trophy icon shows instead.
+      Edit the title, event and year. Copy a whole <article class="award"> block to add more.
+    -->
+      <section id="awards" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Recognition</p>
+            <h2 class="title">Awards &amp; Honours</h2>
+            <p class="sub">Moments that made the journey worth it - 6x Best Sufi Singer</p>
+          </div>
+
+          <div class="awards">
+            <article class="award reveal">
+              <div class="award-img">
+                <img
+                  src="assets/images/award1.jpeg"
+                  alt="Award 1"
+                  loading="lazy"
+                />
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <span class="award-year">2025</span>
+            </article>
+
+            <article class="award reveal">
+              <div class="award-img">
+                <img
+                  src="assets/images/award2.jpeg"
+                  alt="Award 2"
+                  loading="lazy"
+                />
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <span class="award-year">2025</span>
+            </article>
+
+            <article class="award reveal">
+              <div class="award-img">
+                <img
+                  src="assets/images/award3.jpeg"
+                  alt="Award 3"
+                  loading="lazy"
+                />
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <span class="award-year">2025</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section id="gallery" class="section section-alt">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Gallery</p>
+            <h2 class="title">On Stage</h2>
+            <p class="sub">
+              Moments from the mic. Tap a photo to view it larger.
+            </p>
+          </div>
+
+          <div class="gallery">
+            <button
+              class="shot reveal"
+              data-full="assets/images/stage1.jpg"
+              data-alt="Live concert 1 – Arbaaz with guitar"
+            >
+              <img
+                src="assets/images/stage1.jpg"
+                alt="Live concert 1 – Arbaaz with guitar"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="shot reveal"
+              data-full="assets/images/stage2.jpg"
+              data-alt="Live concert 2 – Arbaaz singing"
+            >
+              <img
+                src="assets/images/stage2.jpg"
+                alt="Live concert 2 – Arbaaz singing"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="shot reveal"
+              data-full="assets/images/stage3.jpg"
+              data-alt="Live concert 3 – Arbaaz performing for the crowd"
+            >
+              <img
+                src="assets/images/stage3.jpg"
+                alt="Live concert 3 – Arbaaz performing for the crowd"
+                loading="lazy"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Contact</p>
+            <h2 class="title">Get in Touch</h2>
+            <p class="sub">
+              Shows, collaborations or just a kind word – I'd love to hear from
+              you.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="form-card reveal">
+              <form
+                id="contactForm"
+                action="https://formspree.io/f/manogyrw"
+                method="POST"
+              >
+                <label class="field">
+                  <span>Name</span>
+                  <input
+                    type="text"
+                    name="name"
+                    placeholder="Your name"
+                    autocomplete="name"
+                    required
+                  />
+                </label>
+                <label class="field">
+                  <span>Email</span>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </label>
+                <label class="field">
+                  <span>Message</span>
+                  <textarea
+                    name="message"
+                    rows="5"
+                    placeholder="Drop a message…"
+                    required
+                  ></textarea>
+                </label>
+                <button type="submit" class="btn btn-primary" id="sendBtn">
+                  Send <i class="fa-solid fa-paper-plane"></i>
+                </button>
+                <p class="form-error" id="formError" role="alert" hidden></p>
+              </form>
+
+              <div class="thanks" id="thankYouMessage" hidden>
+                <i class="fa-solid fa-circle-check"></i>
+                <h3>Thank you for your message!</h3>
+                <p>I'll get back to you soon.</p>
+              </div>
+            </div>
+
+            <aside class="info-card reveal">
+              <h3>Reach me directly</h3>
+              <a class="info-row" href="mailto:arbaazh66@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span><small>Email</small>arbaazh66@gmail.com</span>
+              </a>
+              <a
+                class="info-row"
+                href="https://wa.me/919875376808"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="fa-brands fa-whatsapp"></i>
+                <span><small>WhatsApp</small>+91 9875376808</span>
+              </a>
+
+              <h3 class="follow">Social handles</h3>
+              <div class="socials">
+                <a
+                  href="https://www.instagram.com/arbu_sings_"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Instagram"
+                  ><i class="fa-brands fa-instagram"></i
+                ></a>
+                <a
+                  href="https://open.spotify.com/user/31hig2fpqnw2rd3azkpys4knxsnu?si=ExfqGuMfSNC5Zba9eg06Fw"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Spotify"
+                  ><i class="fa-brands fa-spotify"></i
+                ></a>
+                <a
+                  href="https://www.facebook.com/%C3%80rb%C3%A0%C3%A0z%20H%C3%BASs%C3%A1in"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Facebook"
+                  ><i class="fa-brands fa-facebook"></i
+                ></a>
+                <a
+                  href="https://www.youtube.com/@arbuvlogs66"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="YouTube"
+                  ><i class="fa-brands fa-youtube"></i
+                ></a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        &copy; <span id="year">2025</span> Arbaaz Hossain. Live the music
+        <i class="fa-solid fa-microphone-lines"></i>
+      </p>
+    </footer>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lb-close" id="lbClose" aria-label="Close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lbImg" src="" alt="" />
     </div>
-    </div>
-
-    <!-- hidden thank-you text -->
-    <p id="thankYouMessage">
-      Thank you for your message!
-    </p>
-
-
-    <div class="social-links">
-      <h3 class="glow-text">Social handles</h3>
-      <div class="social-icons">
-        <a href="https://www.instagram.com/arbu_sings_" target="_blank"><i class="fab fa-instagram"></i></a>
-        <a href="https://open.spotify.com/user/31hig2fpqnw2rd3azkpys4knxsnu?si=ExfqGuMfSNC5Zba9eg06Fw" target="_blank"><i class="fab fa-spotify"></i></a>
-        <a href="https://www.facebook.com/Àrbààz HúSsáin" target="_blank"><i class="fab fa-facebook"></i></a>
-        <a href="https://www.youtube.com/@arbuvlogs66" target="_blank"><i class="fab fa-youtube"></i></a>
-      </div>
-
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 (Arbaaz Hossain). Live the music🎙</p>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-
-  /* ─── ① Fade-in sections (unchanged) ───────────────────────── */
-  const sections = document.querySelectorAll('.page');
-  const observer = new IntersectionObserver(
-    entries => entries.forEach(e => {
-      if (e.isIntersecting) e.target.classList.add('visible');
-    }),
-    { threshold: 0.3 }
-  );
-  sections.forEach(sec => observer.observe(sec));
-
-  /* ─── ② Scroll-spy nav highlight (unchanged) ───────────────── */
-  const navLinks = document.querySelectorAll('.nav-links a');
-  window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(sec => {
-      if (pageYOffset >= sec.offsetTop - 120) current = sec.id;
-    });
-    navLinks.forEach(a => {
-      a.classList.toggle('active', a.getAttribute('href') === `#${current}`);
-    });
-  });
-
-  /* ─── ③ Ajax form submit to Formspree (NEW endpoint) ───────── */
-  const form     = document.getElementById('contactForm');
-  const thankYou = document.getElementById('thankYouMessage');
-
-  form.addEventListener('submit', async e => {
-    e.preventDefault();                                // stop default post
-
-    const data = new FormData(form);                   // gather fields
-    data.delete('upload');                             // remove file if on free plan
-
-    try {
-      const res = await fetch('https://formspree.io/f/manogyrw', {
-        method: 'POST',
-        body:   data,
-        headers:{ Accept: 'application/json' }
-      });
-
-      if (res.ok) {
-        form.reset();
-        form.style.display = 'none';
-        thankYou.style.display = 'block';
-      } else {
-        alert('Sorry, something went wrong. Please try again later.');
-      }
-    } catch (err) {
-      alert('Network error. Please try again later.');
-      console.error(err);
-    }
-  });
-});
-</script>
-
+  </body>
 </html>
